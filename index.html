@@ -189,6 +189,7 @@
       <button onclick="switchTab('writing')" class="tab-btn px-4 py-3 text-sm whitespace-nowrap" data-tab="writing">✍️ Writing Templates</button>
       <button onclick="switchTab('speaking')" class="tab-btn px-4 py-3 text-sm whitespace-nowrap" data-tab="speaking">🗣️ Speaking</button>
       <button onclick="switchTab('resources')" class="tab-btn px-4 py-3 text-sm whitespace-nowrap" data-tab="resources">🔗 Resources</button>
+      <button onclick="switchTab('streaming')" class="tab-btn px-4 py-3 text-sm whitespace-nowrap" data-tab="streaming">🎬 Trancy &amp; Streaming</button>
       <button onclick="switchTab('psychology')" class="tab-btn px-4 py-3 text-sm whitespace-nowrap" data-tab="psychology">🧠 Psychology</button>
       <button onclick="switchTab('examday')" class="tab-btn px-4 py-3 text-sm whitespace-nowrap" data-tab="examday">🏆 Exam Day</button>
     </div>
@@ -222,7 +223,7 @@
           <div class="p-4 space-y-3 text-sm">
             <div class="flex gap-3 items-start">
               <span class="bg-blue-500/20 text-blue-600 px-2 py-0.5 rounded text-xs font-mono mt-0.5">20 min</span>
-              <div><strong>Listening Practice</strong> — Listen to a podcast/news segment. First without text, then with transcript. From Phase 2: practice with exam-format Hörverstehen (timed, no pausing!).</div>
+              <div><strong>Listening Practice (Spotify / Trancy)</strong> — Listen to a B2 podcast on <strong>Spotify</strong> (Easy German, DW Langsam gesprochene Nachrichten) or a YouTube interview in <strong>Trancy Reading Mode</strong>. First without text, then with transcript. From Phase 2: practice with exam-format Hörverstehen (timed, no pausing!).</div>
             </div>
             <div class="flex gap-3 items-start">
               <span class="bg-blue-500/20 text-blue-600 px-2 py-0.5 rounded text-xs font-mono mt-0.5">15 min</span>
@@ -230,7 +231,7 @@
             </div>
             <div class="flex gap-3 items-start">
               <span class="bg-blue-500/20 text-blue-600 px-2 py-0.5 rounded text-xs font-mono mt-0.5">15 min</span>
-              <div><strong>Speaking Practice</strong> — Monologue on a topic (1.5 min timed). Then practice discussion phrases. 2×/week: iTalki/Tandem session focused on exam format.</div>
+              <div><strong>Speaking Practice (Trancy AI Coach)</strong> — Monologue on a topic (1.5 min timed) OR <strong>Trancy Shadowing Mode</strong> on a YouTube/Netflix scene with AI pronunciation scoring. 2×/week: iTalki/Tandem session focused on exam format.</div>
             </div>
           </div>
         </div>
@@ -240,7 +241,7 @@
           <div class="p-4 space-y-3 text-sm">
             <div class="flex gap-3 items-start">
               <span class="bg-purple-500/20 text-purple-600 px-2 py-0.5 rounded text-xs font-mono mt-0.5">20 min</span>
-              <div><strong>Anki Vocabulary</strong> — Review all due cards + add 10-15 new words from today's study. Use cloze deletion format with full sentences. Focus on Verben mit Präpositionen and Konnektoren.</div>
+              <div><strong>Vocabulary Review (Anki + Trancy)</strong> — Review all due Anki cards + Trancy saved words/dictation practice. Add 10-15 new words/collocations from today's videos or articles. Focus on Verben mit Präpositionen and Konnektoren.</div>
             </div>
             <div class="flex gap-3 items-start">
               <span class="bg-purple-500/20 text-purple-600 px-2 py-0.5 rounded text-xs font-mono mt-0.5">10 min</span>
@@ -248,7 +249,7 @@
             </div>
             <div class="flex gap-3 items-start">
               <span class="bg-purple-500/20 text-purple-600 px-2 py-0.5 rounded text-xs font-mono mt-0.5">20 min</span>
-              <div><strong>Immersion (Fun!)</strong> — German TV with German subtitles, German podcast, German YouTube. This is your reward. Enjoy it! Recommendations: Dark, Tatort, Easy German, DW Documentaries.</div>
+              <div><strong>Immersion (Netflix / YouTube + Trancy)</strong> — Watch a German show (Dark, Babylon Berlin, Tatort, Easy German) using <strong>Trancy dual subtitles</strong> (hover to translate, click to save, German-only on rewatch!).</div>
             </div>
           </div>
         </div>
@@ -743,6 +744,93 @@
           <p>🌐 <strong>grammatiktraining.de</strong> — Free grammar exercises by level</p>
           <p>🌐 <strong>mein-deutschbuch.de</strong> — Grammar reference + exercises</p>
           <p>🌐 <strong>DeutschAkademie.de/online-deutschkurs</strong> — Free grammar exercises</p>
+        </div>
+      </details>
+    </div>
+
+    <!-- ─── TAB: Trancy, Spotify & Streaming ─── -->
+    <div id="tab-streaming" class="tab-content p-6">
+      <h2 class="text-xl font-bold mb-2">🎬 Trancy Premium, Spotify &amp; Streaming Playbook</h2>
+      <p class="text-sm text-[var(--muted-foreground)] mb-4">Turn passive entertainment into active telc B2 exam training. Every tool has a specific job in your daily plan.</p>
+
+      <!-- Trancy Premium -->
+      <details open class="mb-4">
+        <summary class="font-bold text-lg flex items-center gap-2 mb-3"><span class="chv">▶</span> ⚡ Trancy Premium (Your Secret Weapon)</summary>
+        <div class="space-y-3 text-sm">
+          <div class="border border-[var(--border)] rounded-lg p-4">
+            <h4 class="font-semibold mb-1">1. Reading Mode &amp; Theater Mode (YouTube / Netflix / Disney+)</h4>
+            <p class="text-[var(--muted-foreground)]">Stop watching videos with giant English subtitles! Turn on <strong>Reading Mode</strong> on YouTube interviews (e.g. Easy German, MrWissen2go, DW) to get clean, sentence-segmented German transcripts side-by-side. Click any unknown word for an instant AI contextual definition.</p>
+            <p class="text-xs mt-2 bg-blue-500/10 rounded p-2">💡 <strong>Rule:</strong> Set subtitles to <strong>German-only</strong> on first watch, or German + blurred/hidden English (reveal only when stuck).</p>
+          </div>
+
+          <div class="border border-[var(--border)] rounded-lg p-4">
+            <h4 class="font-semibold mb-1">2. Line-by-Line Loop &amp; AI Shadowing Coach (Speaking + Listening!)</h4>
+            <p class="text-[var(--muted-foreground)]">Use Trancy's <strong>sentence loop + AI Pronunciation Evaluation</strong> for 10–15 min/day in Block 2. Pick a 2-minute German clip, listen to one sentence, pause/loop, and repeat out loud matching rhythm and intonation. Trancy scores accuracy &amp; fluency.</p>
+            <p class="text-xs mt-2 bg-green-500/10 rounded p-2">🎯 <strong>telc B2 Hack:</strong> Shadow debate/discussion videos (e.g. <em>ZDFheute</em>, <em>funk</em>, <em>Easy German</em>) to absorb natural connectors (<em>allerdings, meiner Meinung nach, einerseits</em>) for <strong>Mündliche Prüfung Teil 2</strong>.</p>
+          </div>
+
+          <div class="border border-[var(--border)] rounded-lg p-4">
+            <h4 class="font-semibold mb-1">3. Unlimited Contextual Vocab &amp; Practice Modes</h4>
+            <p class="text-[var(--muted-foreground)]">With Premium, save unlimited words/sentences directly from videos—every saved word keeps its video clip context and gets highlighted in future videos. Review them using Trancy's <strong>Dictation (Hörverstehen!)</strong> and <strong>Fill-in-the-Blank (Sprachbausteine!)</strong> modes.</p>
+            <p class="text-xs mt-2 bg-blue-500/10 rounded p-2">💡 <strong>Save chunks, not single words:</strong> Save full phrases like <em>"eine Entscheidung treffen"</em> or <em>"darauf achten, dass..."</em>.</p>
+          </div>
+
+          <div class="border border-[var(--border)] rounded-lg p-4">
+            <h4 class="font-semibold mb-1">4. Web &amp; PDF AI Translation (Leseverstehen Booster)</h4>
+            <p class="text-[var(--muted-foreground)]">Use Trancy's web/PDF immersion when reading <em>DW, tagesschau.de, ZEIT,</em> or <em>Spiegel</em>. Read the German paragraph first without translation, then hover/click only the 2–3 words blocking comprehension.</p>
+          </div>
+        </div>
+      </details>
+
+      <!-- Spotify -->
+      <details open class="mb-4">
+        <summary class="font-bold text-lg flex items-center gap-2 mb-3"><span class="chv">▶</span> 🎧 Spotify (Commute, Gym &amp; Block 2 Listening)</summary>
+        <div class="space-y-3 text-sm">
+          <div class="border border-[var(--border)] rounded-lg p-4">
+            <h4 class="font-semibold mb-2">Best German Podcasts for B2 (Listen at 1.0× or 0.9×, then 1.1×!)</h4>
+            <ul class="space-y-1.5 text-[var(--muted-foreground)]">
+              <li>🎙️ <strong>Easy German Podcast</strong> — Natural conversation on everyday &amp; cultural topics (matches Speaking Teil 1 &amp; 2)</li>
+              <li>🎙️ <strong>DW Langsam gesprochene Nachrichten</strong> — Clear, formal vocabulary (matches Hörverstehen Teil 2 &amp; 3)</li>
+              <li>🎙️ <strong>Auf Deutsch gesagt!</strong> — Specifically made for B2–C1 learners; explains idioms and nuanced expressions</li>
+              <li>🎙️ <strong>Tagesschau in 100 Sekunden</strong> — 2-minute daily news burst for busy days</li>
+              <li>🎙️ <strong>Deutschlandfunk Nova – Hörsaal / Eine Stunde History</strong> — Great for longer B2/C1 listening stamina</li>
+            </ul>
+          </div>
+
+          <div class="border border-[var(--border)] rounded-lg p-4">
+            <h4 class="font-semibold mb-1">How to Use Spotify Actively (Not Just Background Noise)</h4>
+            <ol class="space-y-1 text-[var(--muted-foreground)]">
+              <li>1. <strong>Commute / Chores (Passive):</strong> Let German audio run to train your ear's speed &amp; melody.</li>
+              <li>2. <strong>Block 2 (Active 20 min):</strong> Pick a 5-min segment, listen once for gist, listen again and write down 3–5 useful phrases or summary bullet points in German.</li>
+              <li>3. <strong>Lyrics Mode (Music):</strong> Follow German lyrics on Spotify (<em>AnnenMayKantereit, Cro, Lea, Alligatoah</em>) to lock in pronunciation and colloquial rhythm.</li>
+            </ol>
+          </div>
+        </div>
+      </details>
+
+      <!-- Streaming Platforms -->
+      <details open class="mb-4">
+        <summary class="font-bold text-lg flex items-center gap-2 mb-3"><span class="chv">▶</span> 📺 Netflix, YouTube, Disney+ &amp; ARD/ZDF (The 3-Pass Method)</summary>
+        <div class="space-y-3 text-sm">
+          <div class="border border-[var(--border)] rounded-lg p-4">
+            <h4 class="font-semibold mb-2">Best Content by Platform (B2 Sweet Spot)</h4>
+            <ul class="space-y-1.5 text-[var(--muted-foreground)]">
+              <li>🔴 <strong>YouTube + Trancy (Best ROI for telc B2):</strong> <em>Easy German</em> (street interviews), <em>Deutsch mit Marija</em> (exam prep), <em>MrWissen2go</em> (clear, structured explanations of society/politics—goldmine for Speaking Teil 2!), <em>Simplicissimus</em> (engaging documentaries).</li>
+              <li>⚫ <strong>Netflix + Trancy:</strong> <em>Dark</em>, <em>How to Sell Drugs Online (Fast)</em>, <em>Kleo</em>, <em>Babylon Berlin</em>, or <strong>German-dubbed shows you already know</strong> (e.g., <em>Friends, Brooklyn 99, Avatar</em>) — familiar plot = 2× faster vocab acquisition!</li>
+              <li>🔵 <strong>Disney+ / HBO + Trancy:</strong> Rewatch animated/Pixar movies or series in <strong>German audio + Trancy German subtitles</strong> (clear voice acting, zero mumbling).</li>
+              <li>🟢 <strong>ARD Mediathek / ZDF Mediathek (Free!):</strong> <em>Tagesschau, Terra X, ZDF Magazin Royale, Tatort</em> — authentic German TV with German subtitles.</li>
+            </ul>
+          </div>
+
+          <div class="bg-amber-500/10 border border-amber-500/30 rounded-lg p-4">
+            <h4 class="font-semibold mb-1">⚡ The 3-Pass Protocol (20 min Evening Block)</h4>
+            <p class="text-[var(--muted-foreground)]">Don't binge 2 hours passively. Take <strong>one 5–10 min scene or YouTube video</strong>:</p>
+            <ol class="mt-1 space-y-1 text-[var(--muted-foreground)]">
+              <li><strong>Pass 1 (No/German subtitles):</strong> Watch purely for gist. Train your ear for Hörverstehen.</li>
+              <li><strong>Pass 2 (Trancy Dual Subtitles):</strong> Pause on tricky lines, save 5–8 useful phrases/connectors into Trancy.</li>
+              <li><strong>Pass 3 (Trancy Shadowing):</strong> Pick 3–5 natural sentences and shadow them out loud with AI feedback.</li>
+            </ol>
+          </div>
         </div>
       </details>
     </div>
